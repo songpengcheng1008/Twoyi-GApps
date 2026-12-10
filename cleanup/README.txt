@@ -1,0 +1,1 @@
+Manual tool for the known v5.1-twoyi-test1 uninstaller only. First disable legacy modules and fully restart with Core alone. Run Action. Only after CLEANUP GUARD READY may you remove legacy modules using KernelSU UI. Does not remove shared old configuration directories. Not device-tested.

@@ -1,0 +1,6 @@
+id=twoyi_gapps_cleanup
+name=Twoyi GApps Legacy Cleanup Guard (unofficial)
+version=v1.0
+versionCode=1
+author=Twoyi compatibility adaptation
+description=Manual Action only: verifies active Core and neutralizes known legacy LiteGapps uninstaller. No boot hooks.
