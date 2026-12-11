@@ -7,7 +7,7 @@ check_device
 [ ! -e "$WORK" ] || fail 'stage already exists'
 OLD=/data/adb/modules/twoyi_gapps_mount/trial
 [ ! -e "$OLD/armed" ] || fail 'old trial armed; conflict'
-[ ! -d /data/adb/modules/twoyi_gapps_core ] || fail 'RC1 only supports first installation, not live replacement'
+[ ! -d /data/adb/modules/twoyi_gapps_core ] || fail 'Core only supports first installation, not live replacement'
 mkdir -m 0700 "$WORK" || fail 'mkdir stage'
 getprop ro.build.fingerprint > "$WORK/fingerprint" || fail 'fingerprint'
 core_check "$SRC" hash

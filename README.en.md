@@ -1,40 +1,16 @@
-# Twoyi GApps
+# Twoyi GApps v1.0.1 (unofficial)
 
-[简体中文](README.md) · [Release and maintenance guide (Chinese)](发布与维护指南.md) · [Changelog](CHANGELOG.md)
+## Existing installations (v1.0 RC1 or v1.0)
+If already on healthy v1.0.1-RC1, keep it; this release does not require reinstalling or patching that candidate. The upgrade helper is for v1.0 RC1 and v1.0 only.
+Use `Twoyi-GApps-v1.0.1-Upgrade.zip` only on a healthy enabled Core. Back up important app/account data. Install helper in KernelSU, restart if needed, verify the existing Core is healthy, and press Upgrade Helper Action. Do not interrupt. If it says STOP, retain logs; do not uninstall or reinstall Core. If it says UPGRADE PASS, fully restart Twoyi, then press Core Action. Keep Core enabled. The helper is independent and can be removed after successful verification. An interrupted upgrade leaves the Core disabled and a script backup in its stage/upgrade101.* directory; do not manually enable a partially updated module. No changes to Google app data or APK payloads are intended. Existing original LiteGapps uninstaller is not safe to run. The legacy cleanup guard is for v1.0 only; do not use it on v1.0.1.
 
-Twoyi GApps is an unofficial Google Play compatibility module for Twoyi on iOS. It copies and merges selected Android system directories and uses KernelSU boot scripts to bind-mount them. The original system partition stays intact and SELinux remains enforcing.
+## Fresh installations
+Run `python core/build.py <your original LiteGapps-core-arm64-13.0-20261204-official.zip> -o Twoyi-GApps-Android13-arm64-v1.0.1.zip`. The builder verifies six exact payload hashes. Install on clean Twoyi Android 13 ARM64 with compatible KernelSU, without other GApps or a metamodule. Do not use the generated fresh install ZIP to upgrade the existing Core. Do not redistribute Google APKs without authorization.
 
-## Compatibility and verification
+## Changes
+The original four-directory mount engine and core hash table are retained. The nonblocking service and boot-completed hooks share a lock and bounded confirmation worker (24 attempts, 5-second sleeps and bounded package queries). Action may confirm pending state if no worker holds the lock. A prior unconfirmed but fully mounted boot is eligible for one automatic retry. Explicit mount failure, incomplete mount or repeated interruption remains blocked. Action requests manual recovery on first press when blocked for the known unconfirmed boot case; second press rechecks the original/staged trees and hashes before rearming one guarded boot. Other block causes require investigation. Current and previous mount/confirmation logs are separated when a mount attempt starts. A blocked boot retains the last mount attempt log, not evidence that the blocked boot mounted anything.
 
-| Item | Environment or result |
-| --- | --- |
-| Twoyi Android environment | `twoyi_arm64`, Android 13 / SDK 33, `arm64-v8a` |
-| Device-tested RC1 baseline | Custom KernelSU 3.3.1 (32680-5), kernel 5.10.0-neo |
-| Verified on RC1 | Google Play sign-in, network access, app download, installation and launch, and one persistent boot |
-| Pending device verification | Fresh v1.0 installs, the legacy cleanup tool, repeated cold starts, long-term stability, Play Integrity and certification status |
+GSF lookup is local and read-only; only SHA256 of the current user's first successful ID is saved as a baseline in the Core stage directory. The raw ID appears in manual Action output; redact it before sharing. Baseline does not mean server registration succeeded. No device ID rewrite, account token backup/restore, certification bypass or automatic registration is implemented. Use Google's official https://www.google.com/android/uncertified/ if needed. Data loss and server acceptance are not ruled out.
 
-## Build the installer locally
-
-Use Python 3.11 or later and obtain your own authorized copy of the original `LiteGapps-core-arm64-13.0-20261204-official.zip` archive. Run this command from the repository root:
-
-```sh
-python3 core/build.py /path/to/LiteGapps-core-arm64-13.0-20261204-official.zip -o Twoyi-GApps-Android13-arm64-v1.0.zip
-```
-
-The builder verifies the SHA-256 hash and size of three APKs and three permission XML files. The GitHub Release provides the source. Build the installation ZIP locally.
-
-## Install and verify
-
-1. Back up your Twoyi data. Install the locally built ZIP through KernelSU on a matching environment.
-2. Check for `PREPARE PASS: guarded automatic mount enabled for next boot.`, then fully exit and reopen Twoyi.
-3. Run the module's **Action** in KernelSU. Check for `PERSISTENT BOOT PASS; next boot enabled.`, then test Google Play sign-in, downloads and app launch.
-
-Existing RC1 users can stay on RC1. The installer rejects an existing module with the same ID, `twoyi_gapps_core`. See the [maintenance guide](发布与维护指南.md) for pre-installation checks, legacy cleanup and recovery.
-
-## Repository layout and notices
-
-- [core/](core/) contains the KernelSU mount module and Python builder.
-- [cleanup/](cleanup/) contains a manual cleanup guard for a specific legacy LiteGapps installer.
-- The [upstream LiteGapps license notice](core/LICENSE-LiteGapps) is preserved verbatim. Google APKs belong to their respective rights holders. The repository and release source archives contain neither Google APKs nor permission XML files. This community adaptation has no affiliation with Twoyi, Google or LiteGapps.
-
-Before opening an issue, redact accounts, unique device identifiers and other sensitive information from any logs you share.
+## Host verification / limitations
+Shell syntax checked with dash and BusyBox. `python test_state.py` tests the real boot guard and confirmation logic with mocked external commands. It does not test Android mounts, SELinux, KSU script execution, actual timeout or GSF providers, or upgrade operations on device. The v1.0.1 release freezes the device-tested v1.0.1-RC1 behavior; only release labels, metadata and associated integrity hashes changed. If timeout is unsupported, confirmation/GSF lookup fail closed. The RC1 in-place upgrade, restart, Play Store and installed app launch, and original GSF ID retention passed on one device. Fresh installation, repeated cold starts, interrupted boot recovery and long-term stability remain unverified. The final repack has not been separately device-tested. Retain private backups and original RC1 recovery ZIP.

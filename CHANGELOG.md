@@ -1,8 +1,11 @@
 # Changelog
 
-## v1.0 — 2026-12-09
+## v1.0.1 — 2026-12-11
+- Freeze device-tested v1.0.1-RC1 behavior; finalize version metadata.
+- Bounded dual-entry boot confirmation, one guarded retry, manual recovery and separated logs.
+- Read-only GSF lookup, local hash baseline and official registration guidance.
+- In-place upgrade from healthy v1.0 / v1.0 RC1; no intended Google data changes.
+- RC1 upgrade and first reboot passed on one device; fresh install and long-term/abnormal restart tests outstanding.
 
-- 基于已实测 RC1 冻结核心挂载逻辑。
-- 提供本地构建工具及旧模块清理保护源码。
-- 不包含 Google APK 或个人设备日志。
-- 全新安装及长期稳定性仍待验证。
+## v1.0
+- Initial persistent systemless bind-mount release for Twoyi Android 13 ARM64.

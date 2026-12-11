@@ -2,12 +2,27 @@
 MODDIR=${0%/*}
 . "$MODDIR/common.sh"
 [ -f "$WORK/enabled" ] || exit 0
+[ ! -e "$WORK/upgrade_in_progress" ] || exit 0
 [ ! -e "$WORK/blocked" ] || exit 0
+# A missing confirmation is not proof of mount failure. Only retry once,
+# and only if the previous boot finished ALL mount checks.
 if [ -e "$WORK/pending" ]; then
-  printf '%s\n' 'Previous boot did not confirm packages; automatic mounting stopped.' > "$WORK/blocked"
-  sync
-  exit 0
+  if [ ! -e "$WORK/retry_used" ] && grep -q '^BOOT MOUNT PASS;' "$WORK/boot.log"; then
+    printf '%s\n' retry > "$WORK/retry_used" || exit 1
+    sync
+  else
+    printf '%s\n' 'Previous boot did not confirm packages; automatic mounting stopped.' > "$WORK/blocked"
+    sync
+    exit 0
+  fi
 fi
+# Retire old logs before setting the new pending state. Never reuse old PASS.
+for f in boot.log completed.log; do
+  if [ -f "$WORK/$f" ]; then mv -f "$WORK/$f" "$WORK/$f.previous" || exit 1; fi
+done
+# A lock is boot-local by protocol; previous workers cannot survive full restart.
+if [ -d "$WORK/confirm.lock" ]; then rmdir "$WORK/confirm.lock" || exit 1; fi
+rm -f "$WORK/recover_requested" || exit 1
 printf '%s\n' pending > "$WORK/pending" || exit 1
 sync
 exec > "$WORK/boot.log" 2>&1

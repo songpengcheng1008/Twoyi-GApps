@@ -2,7 +2,7 @@
 """Build an unofficial Twoyi GApps ZIP from your own LiteGapps 20261204 archive."""
 import argparse, hashlib, io, re, tarfile, zipfile
 from pathlib import Path
-p=argparse.ArgumentParser(); p.add_argument("upstream",type=Path); p.add_argument("-o","--output",type=Path,default=Path("Twoyi-GApps-Android13-arm64-v1.0.zip")); args=p.parse_args()
+p=argparse.ArgumentParser(); p.add_argument("upstream",type=Path); p.add_argument("-o","--output",type=Path,default=Path("Twoyi-GApps-Android13-arm64-v1.0.1.zip")); args=p.parse_args()
 root=Path(__file__).resolve().parent
 hashes={name:(sha,int(size)) for sha,size,name in re.findall(r"^([0-9a-f]{64}) (\d+) (\S+)$",(root/"common.sh").read_text(),re.M)}
 assert len(hashes)==6
@@ -22,7 +22,7 @@ with zipfile.ZipFile(args.upstream) as upstream:
 if files.keys()!=hashes.keys(): raise ValueError("Missing expected payload")
 if args.output.exists(): raise FileExistsError(args.output)
 with zipfile.ZipFile(args.output,"x",compression=zipfile.ZIP_DEFLATED,compresslevel=6) as out:
-    for name in ("LICENSE-LiteGapps","README.txt","module.prop","action.sh","boot-completed.sh","common.sh","customize.sh","post-fs-data.sh","prepare.sh"):
+    for name in ("LICENSE-LiteGapps","README.txt","module.prop","action.sh","boot-completed.sh","common.sh","customize.sh","post-fs-data.sh","prepare.sh","service.sh","verify.sh","recover.sh","gsf.sh"):
         out.write(root/name,name)
     for name in sorted(files): out.writestr("payload/"+name,files[name])
 with zipfile.ZipFile(args.output) as out:

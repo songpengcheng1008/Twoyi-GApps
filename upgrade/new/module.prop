@@ -1,0 +1,6 @@
+id=twoyi_gapps_core
+name=Twoyi GApps Core - persistent v1.0.1 (unofficial)
+version=v1.0.1
+versionCode=4
+author=Unofficial Twoyi adaptation; upstream LiteGapps wahyu6070
+description=Bounded boot confirmation; one guarded retry; Action status, recovery and private GSF lookup.
