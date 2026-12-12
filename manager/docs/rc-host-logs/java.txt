@@ -1,0 +1,12 @@
+13/13 host checks PASS (Java runner and result parser only)
+45/45 Manager host checks PASS
+160/160 Journal/UI state host checks PASS
+57/57 presentation/history host checks PASS
+9/9 product presentation checks PASS
+43/43 capability parser and history checks PASS
+30/30 migration drill Java checks PASS
+33/33 backend migration Java checks PASS
+40/40 upgrade package checks PASS
+26/26 upgrade plan checks PASS
+171/171 guided workflow checks PASS
+44/44 ScriptBackup checks PASS

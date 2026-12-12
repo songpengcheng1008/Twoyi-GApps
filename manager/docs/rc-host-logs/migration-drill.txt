@@ -1,0 +1,30 @@
+PASS dash rolled back
+PASS dash repeat
+PASS dash no active transaction
+PASS dash active transaction
+PASS dash health GSF unavailable
+PASS dash health mount failure
+PASS dash label missing
+PASS dash rename failure
+PASS dash candidate corrupt
+PASS dash tampered action.sh
+PASS dash tampered module.prop
+PASS dash manager busy
+PASS dash installer removed
+PASS dash already named
+PASS busybox rolled back
+PASS busybox repeat
+PASS busybox no active transaction
+PASS busybox active transaction
+PASS busybox health GSF unavailable
+PASS busybox health mount failure
+PASS busybox label missing
+PASS busybox rename failure
+PASS busybox candidate corrupt
+PASS busybox tampered action.sh
+PASS busybox tampered module.prop
+PASS busybox manager busy
+PASS busybox installer removed
+PASS busybox already named
+28/28 migration drill shell checks PASS
+EXIT_CODE=0

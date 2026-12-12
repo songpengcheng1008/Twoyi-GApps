@@ -1,0 +1,6 @@
+id=twoyi_gapps_manager
+name=Twoyi GApps Manager Backend (unofficial)
+version=v1.1.0
+versionCode=3
+author=Unofficial Twoyi adaptation; upstream LiteGapps wahyu6070
+description=Local GApps diagnostics, script backup, supported version maintenance and recovery. No boot hooks.

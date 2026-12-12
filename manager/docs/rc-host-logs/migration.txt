@@ -1,0 +1,54 @@
+PASS dash verify without backup
+PASS dash rollback without migration
+PASS dash active Core transaction
+PASS dash health failure
+PASS dash missing label
+PASS dash lock collision
+PASS dash rename failure before backup
+PASS dash corrupt candidate
+PASS dash precommit failure
+PASS dash migrate
+PASS dash verify migrated
+PASS dash repeat migrate denied
+PASS dash formal action tamper
+PASS dash damaged backup rollback denied
+PASS dash rollback
+PASS dash verify rollback
+PASS dash repeat rollback denied
+PASS dash postcommit simulated interruption
+PASS dash recover by verifying committed bytes
+PASS dash rollback after interruption
+PASS dash SIGKILL before live rename
+PASS dash verify after SIGKILL
+PASS dash SIGKILL after live rename
+PASS dash verify after SIGKILL
+PASS dash rollback after SIGKILL
+PASS dash named install no backup
+PASS busybox verify without backup
+PASS busybox rollback without migration
+PASS busybox active Core transaction
+PASS busybox health failure
+PASS busybox missing label
+PASS busybox lock collision
+PASS busybox rename failure before backup
+PASS busybox corrupt candidate
+PASS busybox precommit failure
+PASS busybox migrate
+PASS busybox verify migrated
+PASS busybox repeat migrate denied
+PASS busybox formal action tamper
+PASS busybox damaged backup rollback denied
+PASS busybox rollback
+PASS busybox verify rollback
+PASS busybox repeat rollback denied
+PASS busybox postcommit simulated interruption
+PASS busybox recover by verifying committed bytes
+PASS busybox rollback after interruption
+PASS busybox SIGKILL before live rename
+PASS busybox verify after SIGKILL
+PASS busybox SIGKILL after live rename
+PASS busybox verify after SIGKILL
+PASS busybox rollback after SIGKILL
+PASS busybox named install no backup
+52/52 backend migration shell checks PASS
+EXIT_CODE=0

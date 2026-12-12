@@ -1,0 +1,34 @@
+PASS dash JOURNAL STATE: NONE
+PASS dash JOURNAL STATE: PREPARED
+PASS dash JOURNAL STATE: APPLYING
+PASS dash JOURNAL STATE: COMMITTED
+PASS dash JOURNAL STATE: DONE
+PASS dash JOURNAL STATE: ROLLBACK_READY
+PASS dash JOURNAL STATE: ROLLING_BACK
+PASS dash JOURNAL STATE: ROLLED_BACK
+PASS dash STOP: unexpected transaction state
+PASS dash STOP: unexpected transaction state
+PASS dash STOP: transaction journal unsafe
+PASS dash STOP: transaction journal unsafe
+PASS dash STOP: transaction journal unsafe
+PASS dash STOP: manager busy
+PASS dash STOP: backend hash mismatch
+PASS dash STOP: backend hash mismatch
+PASS busybox JOURNAL STATE: NONE
+PASS busybox JOURNAL STATE: PREPARED
+PASS busybox JOURNAL STATE: APPLYING
+PASS busybox JOURNAL STATE: COMMITTED
+PASS busybox JOURNAL STATE: DONE
+PASS busybox JOURNAL STATE: ROLLBACK_READY
+PASS busybox JOURNAL STATE: ROLLING_BACK
+PASS busybox JOURNAL STATE: ROLLED_BACK
+PASS busybox STOP: unexpected transaction state
+PASS busybox STOP: unexpected transaction state
+PASS busybox STOP: transaction journal unsafe
+PASS busybox STOP: transaction journal unsafe
+PASS busybox STOP: transaction journal unsafe
+PASS busybox STOP: manager busy
+PASS busybox STOP: backend hash mismatch
+PASS busybox STOP: backend hash mismatch
+32/32 journal shell checks PASS
+EXIT_CODE=0

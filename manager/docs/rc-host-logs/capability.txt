@@ -1,0 +1,86 @@
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: REVIEW_ONLY
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: REVIEW_ONLY
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: REVIEW_ONLY
+PASS dash Beta2-Manager.zip STOP: unexpected transaction state
+PASS dash Beta2-Manager.zip STOP: transaction journal unsafe
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip STOP: backend hash mismatch
+PASS dash Beta2-Manager.zip STOP: backend hash mismatch
+PASS dash Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS dash Beta2-Manager.zip STOP: manager busy
+PASS dash Beta2-Manager.zip STOP: Beta2 backend disabled or pending update
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip STOP: unexpected transaction state
+PASS dash Backend-v1.1.0-candidate.zip STOP: transaction journal unsafe
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip STOP: backend hash mismatch
+PASS dash Backend-v1.1.0-candidate.zip STOP: backend hash mismatch
+PASS dash Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS dash Backend-v1.1.0-candidate.zip STOP: manager busy
+PASS dash Backend-v1.1.0-candidate.zip STOP: Beta2 backend disabled or pending update
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: REVIEW_ONLY
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: REVIEW_ONLY
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: REVIEW_ONLY
+PASS busybox Beta2-Manager.zip STOP: unexpected transaction state
+PASS busybox Beta2-Manager.zip STOP: transaction journal unsafe
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip STOP: backend hash mismatch
+PASS busybox Beta2-Manager.zip STOP: backend hash mismatch
+PASS busybox Beta2-Manager.zip MIGRATION PREFLIGHT: BLOCKED
+PASS busybox Beta2-Manager.zip STOP: manager busy
+PASS busybox Beta2-Manager.zip STOP: Beta2 backend disabled or pending update
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip STOP: unexpected transaction state
+PASS busybox Backend-v1.1.0-candidate.zip STOP: transaction journal unsafe
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip STOP: backend hash mismatch
+PASS busybox Backend-v1.1.0-candidate.zip STOP: backend hash mismatch
+PASS busybox Backend-v1.1.0-candidate.zip MIGRATION PREFLIGHT: ALREADY_NAMED
+PASS busybox Backend-v1.1.0-candidate.zip STOP: manager busy
+PASS busybox Backend-v1.1.0-candidate.zip STOP: Beta2 backend disabled or pending update
+84/84 capability shell checks PASS
+EXIT_CODE=0

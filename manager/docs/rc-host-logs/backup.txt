@@ -1,0 +1,28 @@
+PASS dash RC1 backup exact bytes
+PASS dash repeat backup exact bytes
+PASS dash unfinished transaction rejected
+PASS dash rolled-back state backup
+PASS dash GSF mismatch blocks capture
+PASS dash mount namespace failure
+PASS dash encoding failure rejects partial
+PASS dash untrusted core rejected
+PASS dash writable core rejected
+PASS dash symlink rejected
+PASS dash lock contention
+PASS dash final backup exact bytes
+PASS dash tampered backend rejected
+PASS busybox RC1 backup exact bytes
+PASS busybox repeat backup exact bytes
+PASS busybox unfinished transaction rejected
+PASS busybox rolled-back state backup
+PASS busybox GSF mismatch blocks capture
+PASS busybox mount namespace failure
+PASS busybox encoding failure rejects partial
+PASS busybox untrusted core rejected
+PASS busybox writable core rejected
+PASS busybox symlink rejected
+PASS busybox lock contention
+PASS busybox final backup exact bytes
+PASS busybox tampered backend rejected
+26/26 independent shell backup checks PASS
+EXIT_CODE=0

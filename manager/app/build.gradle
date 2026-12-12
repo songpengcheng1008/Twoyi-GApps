@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.twoyigapps.probe'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.twoyigapps.probe'
+        minSdk 26
+        targetSdk 33
+        versionCode 17
+        versionName '1.1.1'
+    }
+    buildFeatures { buildConfig true }
+    buildTypes { release { debuggable false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

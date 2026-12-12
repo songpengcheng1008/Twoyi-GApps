@@ -1,0 +1,34 @@
+PASS ['dash'] status
+PASS ['dash'] unsupported environment
+PASS ['dash'] modified backend
+PASS ['dash'] writable backend rejected
+PASS ['dash'] symlink rejected
+PASS ['dash'] disabled backend rejected
+PASS ['dash'] unfinished transaction refuses
+PASS ['dash'] completed journal allows status
+PASS ['dash'] explicit status ignores selector
+PASS ['dash'] real backup integration with simulated Android
+PASS ['dash'] backup repeat
+PASS ['dash'] roundtrip verification
+PASS ['dash'] bad returned archive refuses
+PASS ['dash'] GSF unavailable health rejects
+PASS ['dash'] mount namespace failure
+PASS ['dash'] shared lock contention
+PASS ['busybox', 'sh'] status
+PASS ['busybox', 'sh'] unsupported environment
+PASS ['busybox', 'sh'] modified backend
+PASS ['busybox', 'sh'] writable backend rejected
+PASS ['busybox', 'sh'] symlink rejected
+PASS ['busybox', 'sh'] disabled backend rejected
+PASS ['busybox', 'sh'] unfinished transaction refuses
+PASS ['busybox', 'sh'] completed journal allows status
+PASS ['busybox', 'sh'] explicit status ignores selector
+PASS ['busybox', 'sh'] real backup integration with simulated Android
+PASS ['busybox', 'sh'] backup repeat
+PASS ['busybox', 'sh'] roundtrip verification
+PASS ['busybox', 'sh'] bad returned archive refuses
+PASS ['busybox', 'sh'] GSF unavailable health rejects
+PASS ['busybox', 'sh'] mount namespace failure
+PASS ['busybox', 'sh'] shared lock contention
+32/32 shell bridge checks PASS
+EXIT_CODE=0

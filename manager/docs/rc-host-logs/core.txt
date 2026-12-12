@@ -1,0 +1,11 @@
+PASS guard: clean
+PASS guard: one_retry
+PASS guard: second_interruption
+PASS guard: incomplete_mount
+PASS guard: explicit_failure
+PASS guard: stale_pass
+PASS confirm: healthy
+PASS confirm: not_booted
+PASS confirm: mount_missing
+PASS confirm: gsf_missing
+PASS confirm: retry after temporary package unavailability

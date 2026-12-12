@@ -1,0 +1,5 @@
+13/13 host checks PASS (Java runner and result parser only)
+42/42 Manager host checks PASS
+100/100 Journal/UI state host checks PASS
+52/52 presentation/history host checks PASS
+30/30 journal shell checks PASS

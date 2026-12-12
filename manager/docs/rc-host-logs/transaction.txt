@@ -1,0 +1,70 @@
+PASS dash no transaction apply rejected
+PASS dash missing plan rejected
+PASS dash unknown plan rejected
+PASS dash wrong source prepare rejected
+PASS dash prepare
+PASS dash prepare repeat
+PASS dash early rollback denied
+PASS dash apply
+PASS dash apply repeat
+PASS dash verify
+PASS dash rollback
+PASS dash journal ROLLED_BACK
+PASS dash new cycle before verification denied
+PASS dash verify rollback
+PASS dash journal ROLLBACK_VERIFIED
+PASS dash journal ROLLBACK_VERIFIED
+PASS dash journal ROLLED_BACK
+PASS dash journal ROLLED_BACK
+PASS dash unsafe receipt rejected
+PASS dash journal ROLLED_BACK
+PASS dash journal ROLLBACK_VERIFIED
+PASS dash new cycle archives verified prior journal
+PASS dash journal PREPARED
+PASS dash legacy module enabled blocks
+PASS dash recover mixed upgrade
+PASS dash journal ROLLED_BACK
+PASS dash verify recovered rollback
+PASS dash prepare third cycle
+PASS dash apply third cycle
+PASS dash recover committed
+PASS dash verify third cycle
+PASS dash rollback third cycle
+PASS dash corrupt prior journal not archived
+PASS dash live backend tamper rejects
+PASS busybox no transaction apply rejected
+PASS busybox missing plan rejected
+PASS busybox unknown plan rejected
+PASS busybox wrong source prepare rejected
+PASS busybox prepare
+PASS busybox prepare repeat
+PASS busybox early rollback denied
+PASS busybox apply
+PASS busybox apply repeat
+PASS busybox verify
+PASS busybox rollback
+PASS busybox journal ROLLED_BACK
+PASS busybox new cycle before verification denied
+PASS busybox verify rollback
+PASS busybox journal ROLLBACK_VERIFIED
+PASS busybox journal ROLLBACK_VERIFIED
+PASS busybox journal ROLLED_BACK
+PASS busybox journal ROLLED_BACK
+PASS busybox unsafe receipt rejected
+PASS busybox journal ROLLED_BACK
+PASS busybox journal ROLLBACK_VERIFIED
+PASS busybox new cycle archives verified prior journal
+PASS busybox journal PREPARED
+PASS busybox legacy module enabled blocks
+PASS busybox recover mixed upgrade
+PASS busybox journal ROLLED_BACK
+PASS busybox verify recovered rollback
+PASS busybox prepare third cycle
+PASS busybox apply third cycle
+PASS busybox recover committed
+PASS busybox verify third cycle
+PASS busybox rollback third cycle
+PASS busybox corrupt prior journal not archived
+PASS busybox live backend tamper rejects
+68/68 native transaction checks PASS
+EXIT_CODE=0
